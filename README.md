@@ -1,27 +1,26 @@
-#  Module 11 Challenge
-> Module 11 Challenge for ASU AI Bootcamp
+#  Module 13 Challenge
+> Module 13 Classification Challenge for ASU AI Bootcamp
 
-In this challenge, I applied my understanding of the K-means algorithm and principal component analysis (PCA) to classify cryptocurrencies according to their price fluctuations across various timeframes. Specifically, I examined price changes of cryptocurrencies over intervals spanning 24 hours, 7 days, 30 days, 60 days, 200 days, and 1 year.
+In this challenge, I role-played consulting for an Internet Service Provider (ISP) where I was tasked with improving the email filtering system for its customers. I was provided with a dataset that contained information about emails, with two possible classifications: spam and not spam. The ISP wanted me to take this dataset and develop a supervised machine learning (ML) model that will accurately detect spam emails so it can filter them out of its customers' inboxes.
+To achieve the objectives, I created two classification models to fit the provided data, and evaluated which model was more accurate at detecting spam. The models I created were a logistic regression model and a random forest model..
 
 ## Installing / Getting started
 
-Open the Crypto_Clustering.ipynb Jupyter notebook using a Jupyter server. Explore the data.
+Open the spam_detector.ipynb Jupyter notebook using a Jupyter server. Explore the data.
 
 ```jupyter lab
-Crypto_Clustering.ipynb
+spam_detector.ipynb
 ```
 
-Run each part of the code in the notebook to explore the data. Note that some of the code is provided to confirm dataset information and to create the requirements for this project.
+Run each part of the code in the notebook to explore the data.
 
 ## Requirements
-python version: 3.10.14 (main, May  6 2024, 14:42:37) [Clang 14.0.6 ]\
-pandas version: 2.2.2\
-requests version: 2.32.3\
-json version: 2.0.9\
+3.10.14 (main, May  6 2024, 14:42:37) [Clang 14.0.6 ]
+pandas version: 2.2.2
+requests version: 2.32.3
+json version: 2.0.9
 also see requirements.txt for dependency details
 
 ## Contributing
 
-"If you'd like to contribute, please fork the repository and use a feature
-branch. Pull requests are warmly welcome."
-
+"This is a static one-time project and while I love the enthusiasm, contributions would not apply"
